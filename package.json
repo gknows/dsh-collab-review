@@ -3,7 +3,7 @@
   "version": "0.1.1",
   "private": true,
   "license": "MIT",
-  "description": "Collaborative review workflow for DSH: an independent reviewer returns structured findings, the author adjudicates and fixes, then delivers with a review report. Triggered only by /collab-review.",
+  "description": "DeepSeek Harness 的显式协作评审插件：/collab-review 触发只读评审者返回结构化问题清单，主 agent 逐条裁决修复后交付，可选用子 agent 或 Claude Code 作为评审者。",
   "keywords": [
     "dsh",
     "deepseek-harness",
