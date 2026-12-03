@@ -114,3 +114,7 @@ icon.svg                     plugin icon
 - Reviewer = new context (spawn provider, `delivery: 'caller'`), enforced `structured_output` via `outputSchema`, so findings are machine-checkable instead of free prose.
 - Everything fails loudly: missing services, timeouts, unauthenticated CLI — no invented verdicts.
 - Two rounds maximum, then remaining blockers go to the human.
+
+## License
+
+MIT — see [LICENSE](LICENSE).

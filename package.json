@@ -2,7 +2,7 @@
   "name": "@local/dsh-collab-review",
   "version": "0.1.1",
   "private": true,
-  "license": "UNLICENSED",
+  "license": "MIT",
   "description": "Collaborative review workflow for DSH: an independent reviewer returns structured findings, the author adjudicates and fixes, then delivers with a review report. Triggered only by /collab-review.",
   "keywords": [
     "dsh",
