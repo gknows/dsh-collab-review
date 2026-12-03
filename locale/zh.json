@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "协作评审",
+    "description": "提供 /collab-review 协同工作流：作者先完成工作，新上下文的评审者通过 collab_review 工具返回结构化意见，作者逐条裁决、只修合理问题，最后带评审报告交付。另支持外部 Claude Code 作为评审后端。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}

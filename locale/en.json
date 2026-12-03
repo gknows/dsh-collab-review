@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Collaborative review",
+    "description": "Adds the /collab-review workflow: the author finishes the work, a fresh-context reviewer returns structured findings through the collab_review tool, the author adjudicates and fixes only justified points, then delivers with a review report. Also supports an external Claude Code reviewer backend.",
+    "detail": "docs/DETAIL.md"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "name": "@local/dsh-collab-review",
+  "version": "0.1.1",
+  "private": true,
+  "license": "UNLICENSED",
+  "description": "Collaborative review workflow for DSH: an independent reviewer returns structured findings, the author adjudicates and fixes, then delivers with a review report. Triggered only by /collab-review.",
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "plugin",
+    "review",
+    "subagent"
+  ],
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "skill.md",
+    "references/",
+    "locale/",
+    "docs/",
+    "README.md",
+    "icon.svg"
+  ],
+  "peerDependencies": {
+    "@deepseek-ai/schemastery": "^3.18.1"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-plugin-manager",
+        "@deepseek-ai/dsh-client-ui-settings"
+      ]
+    }
+  }
+}

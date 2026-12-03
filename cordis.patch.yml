@@ -1,0 +1,8 @@
+- insert:
+    - id: collab-review
+      name: '@local/dsh-collab-review'
+      config:
+        backend: subagent
+        provider: spawn
+        maxIssues: 12
+        timeoutSeconds: 600
