@@ -9,7 +9,7 @@ author works → reviewer (structured findings) → author adjudicates + fixes �
 ## Install
 
 1. Open the DSH desktop app → **Plugins**.
-2. **Add plugin** → choose the local folder `D:\DSH\plugins\collab-review`.
+2. **Add plugin** → choose this repository's folder (the directory that contains `package.json`).
 3. Installing from a local folder links the bundle into the active profile (`node_modules/@local/dsh-collab-review` → this folder), so the files stay editable in place.
 4. Verify: `/collab-review` should be offered as a gesture in the composer.
 
